@@ -1,0 +1,19 @@
+# RAG çekirdeği (ingest4_documentid.py standardı)
+langchain
+langchain-community
+langchain-experimental
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
+torch
+pymupdf
+
+# semantic_with_llm için LM Studio (OpenAI uyumlu) istemcisi
+openai
+
+# REST API
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
